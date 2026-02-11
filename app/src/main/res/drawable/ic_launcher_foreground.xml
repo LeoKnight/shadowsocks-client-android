@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Shield icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,22L30,33v16.5c0,15.3 10.2,29.6 24,33 13.8,-3.4 24,-17.7 24,-33V33L54,22zM54,53.99h18c-1.4,11.5 -8.6,21.9 -18,25.5V54H36V36.5l18,-8.25V53.99z" />
+</vector>
